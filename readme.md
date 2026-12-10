@@ -6,7 +6,7 @@
 
 | الخدمة | شهريًا | سنويًا |
 |---|---:|---:|
-| Laravel Forge –     | $33.33 | $400 |
+| Laravel Forge      | $33.33 | $400 |
 | Hetzner – Load Balancer | $11.00 | $132 |
 | Hetzner – Database Server | $102.00 | $1,224 |
 | Hetzner – Hosting Servers | $87.00 | $1,044 |
